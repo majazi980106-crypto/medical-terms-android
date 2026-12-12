@@ -1,35 +1,32 @@
-# dependencies
 node_modules/
-
-# expo
 .expo/
 dist/
 web-build/
 expo-env.d.ts
 
-# native
 *.orig.*
 *.jks
+*.keystore
 *.p8
 *.p12
 *.key
 *.mobileprovision
+*.pem
 
-# metro
 .metro-health-check*
-
-# debug
 npm-debug.*
 yarn-debug.*
 yarn-error.*
 
-# macos
 .DS_Store
-*.pem
 
-# local env files
-.env*.local
 .env
+.env.*
+!.env.example
 
-# typescript
 *.tsbuildinfo
+
+android/
+ios/
+
+.bolt/
