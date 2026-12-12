@@ -1,0 +1,1001 @@
+﻿مخفف/اصطلاح,نام کامل انگلیسی,معنی فارسی,دسته‌بندی,توضیح ساده,منبع
+MI,Myocardial infarction,سکته قلبی,قلب و عروق,آسیب عضله قلب به‌دلیل کاهش یا قطع خون‌رسانی,
+HTN,Hypertension,فشار خون بالا,قلب و عروق,بالا بودن پایدار فشار خون,
+BP,Blood pressure,فشار خون,قلب و عروق,فشاری که خون به دیواره رگ‌ها وارد می‌کند,
+HR,Heart rate,ضربان قلب,قلب و عروق,تعداد ضربان قلب در یک دقیقه,
+ECG,Electrocardiogram,نوار قلب,قلب و عروق,ثبت فعالیت الکتریکی قلب,
+CAD,Coronary artery disease,بیماری عروق کرونر,قلب و عروق,بیماری رگ‌های خون‌رسان قلب,
+CHF,Congestive heart failure,نارسایی احتقانی قلب,قلب و عروق,ناتوانی قلب در پمپاژ کافی همراه با احتقان,
+AF,Atrial fibrillation,فیبریلاسیون دهلیزی,قلب و عروق,ریتم نامنظم دهلیزهای قلب,
+VT,Ventricular tachycardia,تاکی‌کاردی بطنی,قلب و عروق,ریتم سریع قلب که از بطن‌ها آغاز می‌شود,
+VF,Ventricular fibrillation,فیبریلاسیون بطنی,قلب و عروق,فعالیت الکتریکی آشفته بطن‌ها,
+ACS,Acute coronary syndrome,سندرم حاد کرونری,قلب و عروق,گروهی از وضعیت‌های ناشی از کاهش ناگهانی خون‌رسانی کرونر,
+STEMI,ST-elevation myocardial infarction,سکته قلبی با بالا رفتن قطعه ST,قلب و عروق,نوعی سکته قلبی با الگوی مشخص در نوار قلب,
+NSTEMI,Non-ST-elevation myocardial infarction,سکته قلبی بدون بالا رفتن قطعه ST,قلب و عروق,نوعی سکته قلبی بدون بالا رفتن قطعه ST,
+DVT,Deep vein thrombosis,ترومبوز ورید عمقی,قلب و عروق,تشکیل لخته در ورید عمقی,
+PE,Pulmonary embolism,آمبولی ریه,قلب و عروق,گرفتگی یکی از شریان‌های ریه، معمولاً با لخته,
+PVD,Peripheral vascular disease,بیماری عروق محیطی,قلب و عروق,اختلال عروق خارج از قلب و مغز,
+SOB,Shortness of breath,تنگی نفس,تنفسی,احساس دشواری در تنفس,
+COPD,Chronic obstructive pulmonary disease,بیماری انسدادی مزمن ریه,تنفسی,گروهی از بیماری‌های مزمن که جریان هوا را محدود می‌کنند,
+asthma,Asthma,آسم,تنفسی,بیماری با التهاب و تنگی متغیر راه‌های هوایی,
+PNA,Pneumonia,ذات‌الریه,تنفسی,عفونت بافت ریه,
+TB,Tuberculosis,سل,تنفسی,بیماری عفونی ناشی از باکتری مایکوباکتریوم توبرکلوزیس,
+URI,Upper respiratory infection,عفونت دستگاه تنفسی فوقانی,تنفسی,عفونت بینی، حلق یا بخش‌های بالایی راه تنفسی,
+ARDS,Acute respiratory distress syndrome,سندرم دیسترس حاد تنفسی,تنفسی,آسیب شدید و حاد ریه همراه با اختلال اکسیژن‌رسانی,
+O2,Oxygen,اکسیژن,تنفسی,گاز ضروری برای تنفس سلولی,
+SpO2,Peripheral oxygen saturation,اشباع اکسیژن محیطی,تنفسی,برآورد درصد هموگلوبینِ حامل اکسیژن,
+RR,Respiratory rate,تعداد تنفس,تنفسی,تعداد تنفس در یک دقیقه,
+ABG,Arterial blood gas,گاز خون شریانی,آزمایش‌ها,آزمایشی برای بررسی اکسیژن، دی‌اکسیدکربن و تعادل اسید و باز,
+CXR,Chest X-ray,عکس ساده قفسه سینه,تصویربرداری,تصویربرداری با اشعه ایکس از قفسه سینه,
+CT,Computed tomography,سی‌تی‌اسکن,تصویربرداری,تصویربرداری مقطعی با پرتو ایکس,
+MRI,Magnetic resonance imaging,تصویربرداری تشدید مغناطیسی,تصویربرداری,تصویربرداری با میدان مغناطیسی و امواج رادیویی,
+US,Ultrasound,سونوگرافی,تصویربرداری,تصویربرداری با امواج صوتی,
+EEG,Electroencephalogram,نوار مغز,مغز و اعصاب,ثبت فعالیت الکتریکی مغز,
+CVA,Cerebrovascular accident,سکته مغزی,مغز و اعصاب,آسیب مغزی ناشی از اختلال خون‌رسانی یا خونریزی,
+TIA,Transient ischemic attack,حمله ایسکمیک گذرا,مغز و اعصاب,اختلال گذرای خون‌رسانی مغز بدون انفارکتوس حاد,
+ICP,Intracranial pressure,فشار داخل جمجمه,مغز و اعصاب,فشار داخل فضای جمجمه,
+GCS,Glasgow Coma Scale,مقیاس کمای گلاسکو,مغز و اعصاب,مقیاس ارزیابی سطح هوشیاری,
+seizure,Seizure,تشنج,مغز و اعصاب,فعالیت الکتریکی غیرطبیعی و ناگهانی مغز,
+MS,Multiple sclerosis,ام‌اس,مغز و اعصاب,بیماری التهابی و دمیلینه‌کننده دستگاه عصبی مرکزی,
+PD,Parkinson disease,بیماری پارکینسون,مغز و اعصاب,بیماری عصبی پیشرونده با اختلال حرکت,
+AD,Alzheimer disease,بیماری آلزایمر,مغز و اعصاب,علت شایع زوال شناختی پیشرونده,
+HA,Headache,سردرد,مغز و اعصاب,درد در ناحیه سر,
+LOC,Loss of consciousness,از دست دادن هوشیاری,مغز و اعصاب,کاهش یا فقدان آگاهی از خود و محیط,
+DM,Diabetes mellitus,دیابت,غدد و متابولیسم,اختلال متابولیک همراه با افزایش قند خون,
+T1DM,Type 1 diabetes mellitus,دیابت نوع یک,غدد و متابولیسم,دیابت ناشی از کمبود شدید انسولین,
+T2DM,Type 2 diabetes mellitus,دیابت نوع دو,غدد و متابولیسم,دیابت مرتبط با مقاومت به انسولین و اختلال ترشح آن,
+BG,Blood glucose,قند خون,غدد و متابولیسم,مقدار گلوکز موجود در خون,
+HbA1c,Hemoglobin A1c,هموگلوبین A1c,آزمایش‌ها,شاخصی از میانگین تقریبی قند خون طی چند ماه,
+DKA,Diabetic ketoacidosis,کتواسیدوز دیابتی,غدد و متابولیسم,عارضه حاد دیابت با کتوز و اسیدوز,
+HHS,Hyperosmolar hyperglycemic state,حالت هیپراسمولار هیپرگلیسمیک,غدد و متابولیسم,عارضه شدید دیابت با قند و اسمولالیته بالا,
+TSH,Thyroid-stimulating hormone,هورمون محرک تیروئید,آزمایش‌ها,هورمون هیپوفیز تنظیم‌کننده تیروئید,
+T3,Triiodothyronine,تری‌یدوتیرونین,غدد و متابولیسم,یکی از هورمون‌های تیروئید,
+T4,Thyroxine,تیروکسین,غدد و متابولیسم,یکی از هورمون‌های تیروئید,
+FT4,Free thyroxine,تیروکسین آزاد,آزمایش‌ها,بخش آزاد هورمون T4 در خون,
+Hypothyroidism,Hypothyroidism,کم‌کاری تیروئید,غدد و متابولیسم,تولید ناکافی هورمون‌های تیروئید,
+Hyperthyroidism,Hyperthyroidism,پرکاری تیروئید,غدد و متابولیسم,تولید بیش از حد هورمون‌های تیروئید,
+BMI,Body mass index,شاخص توده بدنی,عمومی,نسبت وزن به مجذور قد,
+CBC,Complete blood count,شمارش کامل سلول‌های خون,آزمایش‌ها,بررسی شمار و برخی ویژگی‌های سلول‌های خونی,
+WBC,White blood cell,گلبول سفید,آزمایش‌ها,سلول‌های دخیل در دفاع ایمنی,
+RBC,Red blood cell,گلبول قرمز,آزمایش‌ها,سلول حامل اکسیژن در خون,
+Hb,Hemoglobin,هموگلوبین,آزمایش‌ها,پروتئین حامل اکسیژن در گلبول قرمز,
+Hct,Hematocrit,هماتوکریت,آزمایش‌ها,درصد حجم خون که از گلبول‌های قرمز تشکیل شده,
+PLT,Platelet,پلاکت,آزمایش‌ها,جزء خونی مؤثر در انعقاد,
+ESR,Erythrocyte sedimentation rate,سرعت رسوب گلبول قرمز,آزمایش‌ها,شاخص غیراختصاصی التهاب,
+CRP,C-reactive protein,پروتئین واکنشی C,آزمایش‌ها,پروتئینی که در التهاب افزایش می‌یابد,
+BMP,Basic metabolic panel,پنل متابولیک پایه,آزمایش‌ها,مجوعه‌ای از آزمایش‌های شیمی خون,
+CMP,Comprehensive metabolic panel,پنل متابولیک جامع,آزمایش‌ها,مجموعه آزمایش‌های متابولیک و کبدی,
+BUN,Blood urea nitrogen,نیتروژن اوره خون,آزمایش‌ها,آزمایش مرتبط با متابولیسم پروتئین و عملکرد کلیه,
+Cr,Creatinine,کراتینین,آزمایش‌ها,ماده‌ای که برای ارزیابی عملکرد کلیه اندازه‌گیری می‌شود,
+eGFR,Estimated glomerular filtration rate,برآورد نرخ پالایش گلومرولی,آزمایش‌ها,برآوردی از توان پالایش کلیه,
+Na,Sodium,سدیم,آزمایش‌ها,الکترولیت مهم در تعادل مایعات,
+K,Potassium,پتاسیم,آزمایش‌ها,الکترولیت مهم برای عملکرد عضلات و قلب,
+Ca,Calcium,کلسیم,آزمایش‌ها,ماده معدنی مهم برای استخوان، عصب و عضله,
+Mg,Magnesium,منیزیم,آزمایش‌ها,الکترولیت مؤثر در عملکرد عصب و عضله,
+LFT,Liver function tests,آزمایش‌های عملکرد کبد,آزمایش‌ها,گروهی از آزمایش‌ها برای ارزیابی آسیب یا عملکرد کبد,
+AST,Aspartate aminotransferase,آسپارتات آمینوترانسفراز,آزمایش‌ها,آنزیمی که در کبد و بافت‌های دیگر وجود دارد,
+ALT,Alanine aminotransferase,آلانین آمینوترانسفراز,آزمایش‌ها,آنزیمی که عمدتاً برای ارزیابی آسیب کبدی بررسی می‌شود,
+ALP,Alkaline phosphatase,آلکالین فسفاتاز,آزمایش‌ها,آنزیمی مرتبط با کبد و استخوان,
+GGT,Gamma-glutamyl transferase,گاما گلوتامیل ترانسفراز,آزمایش‌ها,آنزیمی که در ارزیابی برخی مشکلات کبد و مجاری صفراوی به‌کار می‌رود,
+TBil,Total bilirubin,بیلی‌روبین تام,آزمایش‌ها,رنگدانه حاصل از تجزیه هموگلوبین,
+LDL,Low-density lipoprotein,لیپوپروتئین کم‌چگال,آزمایش‌ها,ذره حامل کلسترول که افزایش آن با خطر قلبی‌عروقی مرتبط است,
+HDL,High-density lipoprotein,لیپوپروتئین پرچگال,آزمایش‌ها,ذره حامل کلسترول که در انتقال آن نقش دارد,
+TG,Triglycerides,تری‌گلیسرید,آزمایش‌ها,نوعی چربی خون,
+TC,Total cholesterol,کلسترول تام,آزمایش‌ها,مجموع کلسترول اندازه‌گیری‌شده در خون,
+PT,Prothrombin time,زمان پروترومبین,آزمایش‌ها,آزمایش ارزیابی بخشی از فرایند انعقاد,
+INR,International normalized ratio,نسبت نرمال‌شده بین‌المللی,آزمایش‌ها,استانداردشده‌ای برای تفسیر زمان پروترومبین,
+aPTT,Activated partial thromboplastin time,زمان نسبی ترومبوپلاستین فعال‌شده,آزمایش‌ها,آزمایش ارزیابی بخشی از مسیر انعقاد,
+UA,Urinalysis,آزمایش کامل ادرار,آزمایش‌ها,بررسی ویژگی‌های فیزیکی، شیمیایی و میکروسکوپی ادرار,
+UTI,Urinary tract infection,عفونت دستگاه ادراری,کلیه و ادرار,عفونت در بخشی از دستگاه ادراری,
+AKI,Acute kidney injury,آسیب حاد کلیه,کلیه و ادرار,افت ناگهانی عملکرد کلیه,
+CKD,Chronic kidney disease,بیماری مزمن کلیه,کلیه و ادرار,اختلال ساختار یا عملکرد کلیه با تداوم طولانی,
+ESRD,End-stage renal disease,بیماری کلیوی مرحله نهایی,کلیه و ادرار,مرحله پیشرفته نارسایی مزمن کلیه,
+UT,Urinary tract,دستگاه ادراری,کلیه و ادرار,مجموعه اندام‌های تولید و دفع ادرار,
+GERD,Gastroesophageal reflux disease,بیماری رفلاکس معده به مری,گوارش,بازگشت محتویات معده به مری همراه با علائم یا عوارض,
+IBS,Irritable bowel syndrome,سندرم روده تحریک‌پذیر,گوارش,اختلال عملکردی روده با درد و تغییر اجابت مزاج,
+IBD,Inflammatory bowel disease,بیماری التهابی روده,گوارش,گروهی از بیماری‌های التهابی مزمن روده,
+UC,Ulcerative colitis,کولیت اولسراتیو,گوارش,بیماری التهابی مزمن روده بزرگ,
+Crohn disease,Crohn disease,بیماری کرون,گوارش,بیماری التهابی مزمن که می‌تواند بخش‌های مختلف گوارش را درگیر کند,
+PUD,Peptic ulcer disease,بیماری زخم پپتیک,گوارش,زخم در پوشش معده یا دوازدهه,
+GI,Gastrointestinal,گوارشی,گوارش,مرتبط با دستگاه گوارش,
+N/V,Nausea and vomiting,تهوع و استفراغ,گوارش,احساس نیاز به استفراغ و خروج محتویات معده,
+腹,Abdomen,شکم,عمومی,ناحیه بدن بین قفسه سینه و لگن,
+Hepatitis,Hepatitis,هپاتیت,گوارش,التهاب کبد,
+Cirrhosis,Cirrhosis,سیروز کبدی,گوارش,آسیب مزمن کبد همراه با فیبروز و تغییر ساختار,
+Pancreatitis,Pancreatitis,التهاب لوزالمعده,گوارش,التهاب پانکراس,
+Appendicitis,Appendicitis,آپاندیسیت,گوارش,التهاب آپاندیس,
+Anemia,Anemia,کم‌خونی,خون,کاهش هموگلوبین یا ظرفیت حمل اکسیژن خون,
+IDA,Iron deficiency anemia,کم‌خونی فقر آهن,خون,کم‌خونی ناشی از کمبود آهن,
+SCD,Sickle cell disease,بیماری سلول داسی‌شکل,خون,اختلال ارثی هموگلوبین,
+ALL,Acute lymphoblastic leukemia,لوسمی لنفوبلاستیک حاد,خون,سرطان حاد سلول‌های پیش‌ساز لنفوئیدی,
+AML,Acute myeloid leukemia,لوسمی میلوئیدی حاد,خون,سرطان حاد سلول‌های پیش‌ساز میلوئیدی,
+CML,Chronic myeloid leukemia,لوسمی میلوئیدی مزمن,خون,نوعی لوسمی مزمن با منشأ میلوئیدی,
+CLL,Chronic lymphocytic leukemia,لوسمی لنفوسیتی مزمن,خون,نوعی لوسمی مزمن لنفوسیتی,
+Hgb,Hemoglobin,هموگلوبین,خون,پروتئین حامل اکسیژن در گلبول قرمز,
+Heme,Hematology,هماتولوژی,خون,شاخه پزشکی مربوط به خون و بیماری‌های آن,
+Oncology,Oncology,انکولوژی,سرطان,شاخه پزشکی مربوط به سرطان,
+Benign,Benign,خوش‌خیم,عمومی,معمولاً غیرسرطانی و بدون تهاجم به بافت‌های دور,
+Malignant,Malignant,بدخیم,عمومی,سرطانی و دارای امکان تهاجم یا گسترش,
+Metastasis,Metastasis,متاستاز,سرطان,انتقال سرطان به بخش دیگری از بدن,
+Biopsy,Biopsy,نمونه‌برداری,تشخیص,برداشتن نمونه بافتی برای بررسی,
+Histology,Histology,بافت‌شناسی,تشخیص,بررسی میکروسکوپی بافت‌ها,
+Pathology,Pathology,آسیب‌شناسی,تشخیص,مطالعه بیماری و تغییرات ناشی از آن,
+Dx,Diagnosis,تشخیص,عمومی,شناسایی بیماری یا وضعیت,
+Tx,Treatment,درمان,عمومی,اقدام برای مدیریت یا درمان بیماری,
+Rx,Prescription,نسخه,داروها,دستور تجویز دارو یا درمان,
+Hx,History,سابقه,عمومی,اطلاعات گذشته پزشکی فرد,
+FH,Family history,سابقه خانوادگی,عمومی,اطلاعات بیماری‌ها در خانواده,
+PMH,Past medical history,سابقه پزشکی گذشته,عمومی,بیماری‌ها و وضعیت‌های پزشکی قبلی,
+PSH,Past surgical history,سابقه جراحی,عمومی,جراحی‌های انجام‌شده در گذشته,
+ROS,Review of systems,مرور دستگاه‌های بدن,عمومی,پرسش نظام‌مند درباره علائم دستگاه‌های مختلف,
+NAD,No acute distress,بدون ناراحتی حاد,عمومی,عبارتی در یادداشت بالینی برای نبود نشانه آشکار ناراحتی حاد,
+WNL,Within normal limits,در محدوده طبیعی,عمومی,نتیجه یا یافته در محدوده مرجع معمول,
+NPO,Nothing by mouth,ناشتا/عدم مصرف خوراکی,عمومی,دستور پرهیز از خوردن و آشامیدن از راه دهان,
+PRN,As needed,در صورت نیاز,داروها,دستور مصرف در صورت نیاز، طبق تجویز,
+BID,Twice daily,روزی دو بار,داروها,دستور مصرف دو بار در روز,
+TID,Three times daily,روزی سه بار,داروها,دستور مصرف سه بار در روز,
+QID,Four times daily,روزی چهار بار,داروها,دستور مصرف چهار بار در روز,
+QD,Once daily,روزی یک بار,داروها,مخففی که ممکن است بدخوانی شود؛ بهتر است در نسخه‌نویسی از آن پرهیز شود,
+qHS,Every night at bedtime,هر شب هنگام خواب,داروها,دستور زمان مصرف هنگام خواب,
+PO,By mouth,از راه دهان,داروها,روش مصرف خوراکی,
+IV,Intravenous,داخل وریدی,داروها,ورود دارو یا مایع به داخل ورید,
+IM,Intramuscular,داخل عضلانی,داروها,تزریق در عضله,
+SC,Subcutaneous,زیرجلدی,داروها,تزریق در بافت زیر پوست,
+ID,Intradermal,داخل‌جلدی,داروها,تزریق در لایه درم پوست,
+OD,Right eye,چشم راست,چشم,در برخی نسخه‌ها به معنی چشم راست است؛ زمینه باید بررسی شود,
+OS,Left eye,چشم چپ,چشم,در برخی نسخه‌ها به معنی چشم چپ است؛ زمینه باید بررسی شود,
+OU,Both eyes,هر دو چشم,چشم,در برخی نسخه‌ها به معنی هر دو چشم است,
+ENT,"Ear, nose and throat",گوش، حلق و بینی,تخصص‌ها,حوزه پزشکی گوش، حلق و بینی,
+Ophthalmology,Ophthalmology,چشم‌پزشکی,تخصص‌ها,تخصص پزشکی بیماری‌های چشم,
+Dermatology,Dermatology,پوست‌شناسی,تخصص‌ها,تخصص پزشکی بیماری‌های پوست,
+Pediatrics,Pediatrics,پزشکی کودکان,تخصص‌ها,شاخه پزشکی مربوط به نوزادان، کودکان و نوجوانان,
+OB/GYN,Obstetrics and gynecology,زنان و زایمان,تخصص‌ها,تخصص مربوط به بارداری و سلامت دستگاه تناسلی زنان,
+Ortho,Orthopedics,ارتوپدی,تخصص‌ها,تخصص بیماری‌ها و آسیب‌های استخوان و دستگاه حرکتی,
+Urology,Urology,اورولوژی,تخصص‌ها,تخصص دستگاه ادراری و دستگاه تناسلی مردان,
+Nephrology,Nephrology,نفرولوژی,تخصص‌ها,تخصص بیماری‌های کلیه,
+Neurology,Neurology,مغز و اعصاب,تخصص‌ها,تخصص بیماری‌های دستگاه عصبی,
+Psychiatry,Psychiatry,روان‌پزشکی,تخصص‌ها,تخصص پزشکی سلامت روان و اختلالات روان‌پزشکی,
+Anesthesia,Anesthesia,بیهوشی,تخصص‌ها,تخصص مراقبت بیهوشی و درد پیرامون عمل,
+ICU,Intensive care unit,بخش مراقبت‌های ویژه,بیمارستان,بخش مراقبت از بیماران بدحال,
+ER,Emergency room,اورژانس,بیمارستان,بخش ارزیابی و درمان فوری,
+OR,Operating room,اتاق عمل,بیمارستان,محل انجام اعمال جراحی,
+OPD,Outpatient department,درمانگاه سرپایی,بیمارستان,بخش ارائه خدمات بدون بستری,
+LOS,Length of stay,مدت بستری,بیمارستان,مدت زمانی که بیمار در بیمارستان می‌ماند,
+D/C,Discharge,ترخیص,بیمارستان,پایان بستری و خروج بیمار از بیمارستان؛ در برخی زمینه‌ها معانی دیگری دارد,
+AMA,Against medical advice,برخلاف توصیه پزشکی,بیمارستان,ترک یا رد مراقبت برخلاف توصیه تیم درمان,
+Code blue,Code blue,کد آبی,اورژانس,اعلام وضعیت ایست قلبی‌تنفسی یا فوریت احیا در بسیاری از مراکز,
+CPR,Cardiopulmonary resuscitation,احیای قلبی ریوی,اورژانس,اقدامات فوری برای حفظ گردش خون و تنفس در ایست قلبی,
+BLS,Basic life support,احیای پایه,اورژانس,مداخلات پایه برای حفظ حیات,
+ACLS,Advanced cardiovascular life support,احیای پیشرفته قلبی‌عروقی,اورژانس,مداخلات پیشرفته در ایست قلبی و وضعیت‌های قلبی‌عروقی,
+Shock,Shock,شوک,اورژانس,نارسایی گردش خون مؤثر و ناکافی بودن خون‌رسانی بافتی,
+Sepsis,Sepsis,سپسیس,اورژانس,اختلال عملکرد تهدیدکننده حیات ناشی از پاسخ نابسامان بدن به عفونت,
+Anaphylaxis,Anaphylaxis,آنافیلاکسی,اورژانس,واکنش حساسیتی شدید و بالقوه تهدیدکننده حیات,
+Fever,Fever,تب,عمومی,افزایش دمای بدن نسبت به محدوده معمول,
+Pain,Pain,درد,عمومی,تجربه حسی و عاطفی ناخوشایند مرتبط با آسیب یا احتمال آن,
+Edema,Edema,ادم/ورم,عمومی,تجمع مایع در بافت‌ها,
+Inflammation,Inflammation,التهاب,عمومی,پاسخ بافتی به آسیب یا عوامل محرک,
+Infection,Infection,عفونت,عمومی,ورود و تکثیر عامل بیماری‌زا در بدن,
+Virus,Virus,ویروس,میکروب‌شناسی,عامل عفونی که برای تکثیر به سلول میزبان نیاز دارد,
+Bacteria,Bacteria,باکتری,میکروب‌شناسی,گروهی از میکروارگانیسم‌های تک‌سلولی,
+Fungus,Fungus,قارچ,میکروب‌شناسی,گروهی از جانداران که برخی گونه‌ها عامل عفونت‌اند,
+Antibiotic,Antibiotic,آنتی‌بیوتیک,داروها,دارویی برای درمان برخی عفونت‌های باکتریایی,
+Antiviral,Antiviral,داروی ضدویروس,داروها,دارویی که تکثیر ویروس را مهار می‌کند,
+Vaccine,Vaccine,واکسن,پیشگیری,ماده‌ای که پاسخ ایمنی محافظتی ایجاد می‌کند,
+Immunity,Immunity,ایمنی,پیشگیری,توان بدن برای دفاع در برابر عوامل بیماری‌زا,
+Allergy,Allergy,حساسیت,ایمنی,واکنش ایمنی به ماده‌ای که معمولاً بی‌ضرر است,
+Autoimmune,Autoimmune,خودایمنی,ایمنی,واکنش ایمنی علیه اجزای بدن,
+Antibody,Antibody,پادتن,ایمنی,پروتئین ایمنی که به آنتی‌ژن متصل می‌شود,
+Antigen,Antigen,آنتی‌ژن,ایمنی,ماده‌ای که می‌تواند پاسخ ایمنی را برانگیزد,
+AIDS,Acquired immunodeficiency syndrome,سندرم نقص ایمنی اکتسابی,عفونی,مرحله‌ای از بیماری ناشی از HIV که با اختلال شدید ایمنی شناخته می‌شود.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ACE,Angiotensin-converting enzyme,آنزیم مبدل آنژیوتانسین,قلب و عروق,آنزیمی که در تنظیم فشار خون نقش دارد.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ADHD,Attention-deficit/hyperactivity disorder,اختلال نقص توجه/بیش‌فعالی,روان‌پزشکی,اختلالی با الگوی پایدار بی‌توجهی و/یا بیش‌فعالی و تکانشگری.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+A fib,Atrial fibrillation,فیبریلاسیون دهلیزی,قلب و عروق,ریتم نامنظم دهلیزهای قلب.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+A&E,Accident and emergency,اورژانس,بیمارستان,بخش رسیدگی به فوریت‌ها؛ اصطلاح رایج در بریتانیا.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+AAROM,Active assistive range of motion,دامنه حرکتی فعال با کمک,توان‌بخشی,حرکتی که بیمار انجام می‌دهد و در صورت نیاز کمک دریافت می‌کند.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ADL,Activities of daily living,فعالیت‌های روزمره زندگی,توان‌بخشی,فعالیت‌های پایه مانند لباس پوشیدن و غذا خوردن.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+AIDS-related complex,AIDS-related complex,مجموعه علائم مرتبط با ایدز,عفونی,اصطلاح تاریخی؛ کاربرد امروزی آن محدود است.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ALS,Amyotrophic lateral sclerosis,اسکلروز جانبی آمیوتروفیک,مغز و اعصاب,بیماری پیشرونده نورون‌های حرکتی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+A/P,Anterior-posterior,قدامی-خلفی,عمومی,جهت یا نمایی از جلو به عقب؛ معنی وابسته به زمینه است.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ASD,Autism spectrum disorder,اختلال طیف اوتیسم,روان‌پزشکی,اختلال عصب‌رشدی با تفاوت‌های ارتباط اجتماعی و الگوهای رفتاری محدود یا تکراری.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ASAP,As soon as possible,در اسرع وقت,عمومی,عبارت زمانی؛ در دستورهای بالینی باید زمان دقیق روشن باشد.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+BKA,Below-knee amputation,قطع عضو زیر زانو,جراحی,قطع اندام تحتانی در سطحی پایین‌تر از زانو.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+B/L,Bilateral,دوطرفه,عمومی,مربوط به هر دو سمت بدن.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+BR,Bed rest,استراحت در بستر,بیمارستان,دستور محدود کردن فعالیت و استراحت در تخت.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+BS,Bowel sounds / breath sounds,صداهای روده / صداهای تنفسی,عمومی,مخفف چندمعنا؛ تفسیر آن به متن یادداشت بستگی دارد.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+Bx,Biopsy,نمونه‌برداری,تشخیص,برداشتن نمونه بافت یا سلول برای بررسی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CABG,Coronary artery bypass graft,پیوند بای‌پس عروق کرونر,قلب و عروق,جراحی ایجاد مسیر جایگزین برای خون‌رسانی به قلب.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CC,Chief complaint,شکایت اصلی,عمومی,دلیل اصلی مراجعه که بیمار بیان می‌کند.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CCU,Coronary care unit,بخش مراقبت‌های کرونری,بیمارستان,بخش پایش و مراقبت بیماران قلبی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CHI,Closed head injury,آسیب بسته سر,مغز و اعصاب,آسیب سر بدون نفوذ جسم به جمجمه.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CN,Cranial nerve,عصب جمجمه‌ای,مغز و اعصاب,یکی از اعصاب منشأگرفته از مغز یا ساقه مغز.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CNS,Central nervous system,دستگاه عصبی مرکزی,مغز و اعصاب,مغز و نخاع.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+c/o,Complains of,شکایت از,عمومی,عبارتی در یادداشت بالینی برای ثبت علامت گزارش‌شده.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CP,Cerebral palsy,فلج مغزی,مغز و اعصاب,گروهی از اختلالات حرکتی ناشی از آسیب یا تفاوت رشد مغز در اوایل زندگی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CPAP,Continuous positive airway pressure,فشار مثبت مداوم راه هوایی,تنفسی,روش حمایت تنفسی با فشار مثبت پیوسته.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CRF,Chronic renal failure,نارسایی مزمن کلیه,کلیه و ادرار,اصطلاح قدیمی‌تر برای کاهش مزمن عملکرد کلیه؛ امروزه CKD رایج‌تر است.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CSF,Cerebrospinal fluid,مایع مغزی‌نخاعی,مغز و اعصاب,مایعی که مغز و نخاع را احاطه می‌کند.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+CV,Cardiovascular,قلبی‌عروقی,قلب و عروق,مرتبط با قلب و رگ‌های خونی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+DNR,Do not resuscitate,عدم انجام احیای قلبی‌ریوی,اورژانس,دستور پزشکی درباره عدم انجام CPR در صورت ایست قلبی‌تنفسی؛ باید طبق مقررات و مستندات تفسیر شود.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+DOA,Dead on arrival,فوت در زمان رسیدن,اورژانس,اصطلاح ثبت وضعیت بیمار هنگام ورود؛ کاربرد وابسته به پروتکل مرکز است.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+DOB,Date of birth,تاریخ تولد,عمومی,تاریخ تولد فرد.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+DOE,Dyspnea on exertion,تنگی نفس هنگام فعالیت,تنفسی,احساس دشواری تنفس هنگام فعالیت.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+d/t,Due to,به‌علت,عمومی,عبارت اختصاری برای بیان علت.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ED,Emergency department,بخش اورژانس,بیمارستان,بخش ارزیابی و درمان فوریت‌های پزشکی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+EKG,Electrocardiogram,نوار قلب,قلب و عروق,نام دیگر ECG برای ثبت فعالیت الکتریکی قلب.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+EMG,Electromyogram,نوار عضله,مغز و اعصاب,آزمایشی برای بررسی فعالیت الکتریکی عضلات.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+EENT,"Eyes, ears, nose and throat",چشم، گوش، بینی و حلق,تخصص‌ها,عنوانی برای معاینه یا حوزه مرتبط؛ کاربرد آن بسته به محل متفاوت است.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ETOH,Ethanol,اتانول/الکل,عمومی,اصطلاحی که در پرونده‌ها معمولاً به الکل اشاره دارد.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+Fx,Fracture,شکستگی,ارتوپدی,گسیختگی پیوستگی استخوان.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+f/u,Follow-up,پیگیری,عمومی,مراجعه یا ارزیابی بعدی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+FWB,Full weight bearing,تحمل کامل وزن,ارتوپدی,اجازه وارد کردن وزن کامل روی اندام، طبق دستور درمانگر.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+GB,Gallbladder,کیسه صفرا,گوارش,اندامی که صفرا را ذخیره می‌کند.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+GE,Gastroenterology,گوارش‌شناسی,تخصص‌ها,تخصص بیماری‌های دستگاه گوارش.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+G/E,Gastroenteritis,التهاب معده و روده,گوارش,التهاب دستگاه گوارش که اغلب با اسهال یا استفراغ همراه است.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+GSW,Gunshot wound,زخم ناشی از گلوله,اورژانس,آسیب ناشی از پرتابه سلاح گرم.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+GTT,Glucose tolerance test,آزمایش تحمل گلوکز,آزمایش‌ها,آزمایشی برای بررسی پاسخ بدن به گلوکز.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+GYN,Gynecology,زنان‌شناسی,تخصص‌ها,تخصص سلامت دستگاه تناسلی زنان.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+HBP,High blood pressure,فشار خون بالا,قلب و عروق,عبارت عمومی برای فشار خون بالا.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+HEENT,"Head, eyes, ears, nose and throat",سر، چشم، گوش، بینی و حلق,عمومی,بخش یا عنوانی در معاینه بالینی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+HOB,Head of bed,سر تخت,بیمارستان,اشاره به بخش بالایی تخت بیمار.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+H&P,History and physical,شرح حال و معاینه فیزیکی,عمومی,ارزیابی شامل شرح حال و معاینه.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+HAV,Hepatitis A virus,ویروس هپاتیت A,عفونی,ویروسی که موجب هپاتیت A می‌شود.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+h/o,History of,سابقه,عمومی,عبارتی برای اشاره به سابقه بیماری یا رویداد.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+I&O,Intake and output,دریافتی و دفعی,بیمارستان,ثبت مایعات دریافتی و دفع‌شده.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+ICCU,Intensive coronary care unit,بخش مراقبت ویژه کرونری,بیمارستان,بخش مراقبت ویژه بیماران قلبی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+IPPB,Intermittent positive-pressure breathing,تنفس با فشار مثبت متناوب,تنفسی,روش حمایتی تنفسی با فشار مثبت در فواصل مشخص.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+Jt.,Joint,مفصل,ارتوپدی,محل اتصال دو یا چند استخوان.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+LUE,Left upper extremity,اندام فوقانی چپ,عمومی,بازو، ساعد و دست سمت چپ.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+LLE,Left lower extremity,اندام تحتانی چپ,عمومی,پا و اندام تحتانی سمت چپ.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+LP,Lumbar puncture,پونکسیون کمری,تشخیص,گرفتن نمونه مایع مغزی‌نخاعی از فضای کمری.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+LPN,Licensed practical nurse,پرستار عملی دارای مجوز,تخصص‌ها,عنوان حرفه‌ای پرستاری در برخی کشورها.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+MCA,Middle cerebral artery,شریان مغزی میانی,مغز و اعصاب,شریانی که بخش‌هایی از مغز را خون‌رسانی می‌کند.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+MICU,Medical intensive care unit,بخش مراقبت ویژه داخلی,بیمارستان,بخش مراقبت از بیماران بدحال با مشکلات داخلی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+MRSA,Methicillin-resistant Staphylococcus aureus,استافیلوکوک اورئوس مقاوم به متی‌سیلین,عفونی,نوعی باکتری مقاوم به برخی آنتی‌بیوتیک‌ها.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+MVA,Motor vehicle accident,تصادف وسیله نقلیه,اورژانس,اصطلاحی برای آسیب ناشی از تصادف جاده‌ای.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+NG,Nasogastric,نازوگاستریک/از بینی به معده,عمومی,مرتبط با لوله‌ای که از بینی به معده می‌رسد.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+NKA,No known allergies,حساسیت شناخته‌شده ندارد,عمومی,ثبت نبود حساسیت شناخته‌شده؛ به معنی تضمین نبود حساسیت نیست.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+NOS,Not otherwise specified,مشخص‌نشده به نحو دیگر,عمومی,برچسبی برای موردی که جزئیات بیشتری ثبت نشده است.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+NST,Nonstress test,تست بدون استرس جنین,زنان و زایمان,آزمونی برای بررسی ضربان قلب جنین در بارداری.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+NWB,Non-weight bearing,عدم تحمل وزن,ارتوپدی,دستور وارد نکردن وزن روی اندام مربوط.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+OOB,Out of bed,خارج از تخت,بیمارستان,اشاره به برخاستن یا خارج شدن بیمار از تخت.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+OTC,Over-the-counter,بدون نسخه,داروها,دارویی که در محل مربوط بدون نسخه قابل تهیه است.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PACU,Post-anesthesia care unit,بخش مراقبت پس از بیهوشی,بیمارستان,بخش پایش بیمار پس از بیهوشی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PAF,Paroxysmal atrial fibrillation,فیبریلاسیون دهلیزی حمله‌ای,قلب و عروق,حملات فیبریلاسیون دهلیزی که شروع و پایان خودبه‌خودی دارند.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PEEP,Positive end-expiratory pressure,فشار مثبت پایان بازدم,تنفسی,فشار باقی‌مانده در راه هوایی در پایان بازدم هنگام تهویه.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PEG,Percutaneous endoscopic gastrostomy,گاستروستومی آندوسکوپیک از راه پوست,گوارش,ایجاد مسیر تغذیه‌ای به معده از طریق دیواره شکم.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PET,Positron emission tomography,تصویربرداری توموگرافی گسیل پوزیترون,تصویربرداری,روش تصویربرداری برای بررسی فعالیت بافت‌ها با ردیاب.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PID,Pelvic inflammatory disease,بیماری التهابی لگن,زنان و زایمان,عفونت دستگاه تناسلی فوقانی زنان.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PNX,Pneumothorax,پنوموتوراکس,تنفسی,وجود هوا در فضای جنب.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PROM,Passive range of motion,دامنه حرکتی غیرفعال,توان‌بخشی,حرکت مفصل توسط نیروی خارجی، نه انقباض فعال بیمار.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+PTA,Prior to admission,پیش از بستری,بیمارستان,عبارت زمانی برای رویداد پیش از بستری؛ مخفف چندمعناست.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+R/O,Rule out,بررسی برای رد,عمومی,یادداشت برای بررسی احتمال یک تشخیص؛ به معنی رد قطعی نیست.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+RCA,Right coronary artery,شریان کرونری راست,قلب و عروق,یکی از شریان‌های خون‌رسان قلب.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+RDS,Respiratory distress syndrome,سندرم دیسترس تنفسی,تنفسی,سندرم اختلال تنفسی؛ نوع و زمینه باید مشخص شود.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+RLE,Right lower extremity,اندام تحتانی راست,عمومی,اندام تحتانی سمت راست.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+RUE,Right upper extremity,اندام فوقانی راست,عمومی,اندام فوقانی سمت راست.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SCC,Squamous cell carcinoma,کارسینوم سلول سنگفرشی,سرطان,نوعی سرطان با منشأ سلول‌های سنگفرشی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SCI,Spinal cord injury,آسیب نخاعی,مغز و اعصاب,آسیب به نخاع که ممکن است عملکرد حرکتی یا حسی را مختل کند.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SGA,Small for gestational age,کوچک برای سن بارداری,زنان و زایمان,وزن یا اندازه کمتر از حد انتظار برای سن بارداری.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SH,Social history,شرح حال اجتماعی,عمومی,اطلاعاتی درباره شرایط زندگی، عادات و عوامل اجتماعی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SICU,Surgical intensive care unit,بخش مراقبت ویژه جراحی,بیمارستان,بخش مراقبت از بیماران بدحال جراحی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SIDS,Sudden infant death syndrome,سندرم مرگ ناگهانی شیرخوار,اطفال,مرگ ناگهانی و غیرقابل توضیح شیرخوار پس از بررسی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SL,Sublingual,زیرزبانی,داروها,روش مصرف دارو زیر زبان.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SNF,Skilled nursing facility,مرکز مراقبت پرستاری تخصصی,بیمارستان,مرکز مراقبت و توان‌بخشی با خدمات پرستاری تخصصی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+SOAP,"Subjective, objective, assessment, plan",ذهنی، عینی، ارزیابی، برنامه,عمومی,ساختار رایج ثبت یادداشت بالینی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+S/P,Status post,پس از/با سابقه انجام,عمومی,اشاره به وضعیتی پس از یک رویداد یا اقدام؛ باید زمینه مشخص باشد.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+STAT,Immediately,فوراً,عمومی,درخواست انجام فوری.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+STD,Sexually transmitted disease,بیماری منتقله از راه جنسی,عفونی,بیماری‌ای که می‌تواند از راه تماس جنسی منتقل شود.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+T&A,Tonsillectomy and adenoidectomy,برداشتن لوزه‌ها و آدنوئید,جراحی,عمل جراحی برداشت لوزه‌ها و آدنوئید.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+TAH,Total abdominal hysterectomy,هیسترکتومی کامل شکمی,زنان و زایمان,برداشت رحم از راه برش شکمی؛ جزئیات عمل باید مشخص شود.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+TPN,Total parenteral nutrition,تغذیه کامل وریدی,تغذیه,تأمین مواد مغذی از راه ورید.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+TPR,"Temperature, pulse, respiration",دما، نبض، تنفس,عمومی,سه مورد از علائم حیاتی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+TBI,Traumatic brain injury,آسیب تروماتیک مغز,مغز و اعصاب,آسیب مغز ناشی از ضربه خارجی.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+THR,Total hip replacement,تعویض کامل مفصل ران,ارتوپدی,جراحی جایگزینی مفصل ران.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+TKR,Total knee replacement,تعویض کامل مفصل زانو,ارتوپدی,جراحی جایگزینی مفصل زانو.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+TNM,"Tumor, node, metastasis",تومور، گره لنفاوی، متاستاز,سرطان,سامانه مرحله‌بندی برخی سرطان‌ها.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+VA,Visual acuity,حدت بینایی,چشم,توانایی دیدن جزئیات.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+VFSS,Videofluoroscopic swallowing study,ارزیابی ویدئوفلوروسکوپی بلع,تشخیص,بررسی تصویری بلع با ماده حاجب.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+VS,Vital signs,علائم حیاتی,عمومی,معمولاً شامل دما، نبض، تنفس و فشار خون.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+WFL,Within functional limits,در محدوده عملکردی,عمومی,یافته‌ای که برای عملکرد موردنظر محدودیت مهمی نشان نمی‌دهد؛ تفسیر وابسته به زمینه.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+w/u,Workup,بررسی تشخیصی,عمومی,مجموعه ارزیابی‌ها برای روشن شدن علت یا تشخیص.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+y.o.,Years old,ساله,عمومی,عبارت برای بیان سن.,ASHA Common Medical Abbreviations; MedlinePlus Appendix B (abbreviations)
+RFT,Renal function tests,آزمایش‌های عملکرد کلیه,آزمایش خون,به «آزمایش‌های عملکرد کلیه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+FBS,Fasting blood sugar,قند خون ناشتا,غدد و متابولیسم,به «قند خون ناشتا» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+RBS,Random blood sugar,قند خون تصادفی,غدد و متابولیسم,به «قند خون تصادفی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+OGTT,Oral glucose tolerance test,آزمون تحمل خوراکی گلوکز,غدد و متابولیسم,به «آزمون تحمل خوراکی گلوکز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PTH,Parathyroid hormone,هورمون پاراتیروئید,غدد و متابولیسم,به «هورمون پاراتیروئید» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ACTH,Adrenocorticotropic hormone,هورمون آدرنوکورتیکوتروپیک,غدد و متابولیسم,به «هورمون آدرنوکورتیکوتروپیک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+GH,Growth hormone,هورمون رشد,غدد و متابولیسم,به «هورمون رشد» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+BSA,Body surface area,سطح بدن,عمومی,به «سطح بدن» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Cl,Chloride,کلراید,آزمایش خون,به «کلراید» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PO4,Phosphate,فسفات,آزمایش خون,به «فسفات» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+UACR,Urine albumin-to-creatinine ratio,نسبت آلبومین به کراتینین ادرار,کلیه,به «نسبت آلبومین به کراتینین ادرار» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+MCV,Mean corpuscular volume,حجم متوسط گلبول قرمز,آزمایش خون,به «حجم متوسط گلبول قرمز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+MCH,Mean corpuscular hemoglobin,مقدار متوسط هموگلوبین گلبول قرمز,آزمایش خون,به «مقدار متوسط هموگلوبین گلبول قرمز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+MCHC,Mean corpuscular hemoglobin concentration,غلظت متوسط هموگلوبین گلبول قرمز,آزمایش خون,به «غلظت متوسط هموگلوبین گلبول قرمز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+RDW,Red cell distribution width,پهنای توزیع گلبول قرمز,آزمایش خون,به «پهنای توزیع گلبول قرمز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ANC,Absolute neutrophil count,تعداد مطلق نوتروفیل,آزمایش خون,به «تعداد مطلق نوتروفیل» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+D-dimer,D-dimer assay,آزمایش دی دایمر,آزمایش خون,به «آزمایش دی دایمر» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+BNP,B-type natriuretic peptide,پپتید ناتریورتیک نوع بی,قلب و عروق,به «پپتید ناتریورتیک نوع بی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NT-proBNP,N-terminal pro-B-type natriuretic peptide,ان‌تی پرو بی‌ان‌پی,قلب و عروق,به «ان‌تی پرو بی‌ان‌پی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Troponin,Cardiac troponin,تروپونین قلبی,قلب و عروق,به «تروپونین قلبی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+CK,Creatine kinase,کراتین کیناز,آزمایش خون,به «کراتین کیناز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+LDH,Lactate dehydrogenase,لاکتات دهیدروژناز,آزمایش خون,به «لاکتات دهیدروژناز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Ferritin,Ferritin,فریتین,آزمایش خون,به «فریتین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+TIBC,Total iron-binding capacity,ظرفیت کل اتصال آهن,آزمایش خون,به «ظرفیت کل اتصال آهن» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+B12,Vitamin B12,ویتامین ب۱۲,تغذیه,به «ویتامین ب۱۲» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Folate,Folate,فولات,تغذیه,به «فولات» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ANA,Antinuclear antibody,آنتی‌بادی ضد هسته,ایمنی‌شناسی,به «آنتی‌بادی ضد هسته» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+RF,Rheumatoid factor,فاکتور روماتوئید,ایمنی‌شناسی,به «فاکتور روماتوئید» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+anti-CCP,Anti-cyclic citrullinated peptide antibody,آنتی‌بادی ضد پپتید سیترولینه حلقوی,ایمنی‌شناسی,به «آنتی‌بادی ضد پپتید سیترولینه حلقوی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HIV,Human immunodeficiency virus,ویروس نقص ایمنی انسانی,عفونی,به «ویروس نقص ایمنی انسانی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HBV,Hepatitis B virus,ویروس هپاتیت ب,عفونی,به «ویروس هپاتیت ب» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HCV,Hepatitis C virus,ویروس هپاتیت سی,عفونی,به «ویروس هپاتیت سی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HPV,Human papillomavirus,ویروس پاپیلومای انسانی,عفونی,به «ویروس پاپیلومای انسانی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HSV,Herpes simplex virus,ویروس هرپس سیمپلکس,عفونی,به «ویروس هرپس سیمپلکس» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+VZV,Varicella-zoster virus,ویروس واریسلا زوستر,عفونی,به «ویروس واریسلا زوستر» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+RSV,Respiratory syncytial virus,ویروس سنسیشیال تنفسی,عفونی,به «ویروس سنسیشیال تنفسی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SARS-CoV-2,Severe acute respiratory syndrome coronavirus 2,ویروس کرونای عامل کووید ۱۹,عفونی,به «ویروس کرونای عامل کووید ۱۹» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PCR,Polymerase chain reaction,واکنش زنجیره‌ای پلیمراز,آزمایش,به «واکنش زنجیره‌ای پلیمراز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NAAT,Nucleic acid amplification test,آزمون تکثیر اسید نوکلئیک,آزمایش,به «آزمون تکثیر اسید نوکلئیک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+AFB,Acid-fast bacilli,باسیل‌های اسیدفست,عفونی,به «باسیل‌های اسیدفست» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HD,Hemodialysis,همودیالیز,کلیه,به «همودیالیز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PDialysis,Peritoneal dialysis,دیالیز صفاقی,کلیه,به «دیالیز صفاقی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+BPH,Benign prostatic hyperplasia,بزرگی خوش‌خیم پروستات,اورولوژی,به «بزرگی خوش‌خیم پروستات» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PSA,Prostate-specific antigen,آنتی‌ژن اختصاصی پروستات,اورولوژی,به «آنتی‌ژن اختصاصی پروستات» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+OAB,Overactive bladder,مثانه بیش‌فعال,اورولوژی,به «مثانه بیش‌فعال» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+IUD,Intrauterine device,وسیله داخل رحمی,زنان و زایمان,به «وسیله داخل رحمی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+LMP,Last menstrual period,آخرین قاعدگی,زنان و زایمان,به «آخرین قاعدگی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+EDD,Estimated date of delivery,تاریخ احتمالی زایمان,زنان و زایمان,به «تاریخ احتمالی زایمان» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+GDM,Gestational diabetes mellitus,دیابت بارداری,زنان و زایمان,به «دیابت بارداری» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PMS,Premenstrual syndrome,سندرم پیش از قاعدگی,زنان و زایمان,به «سندرم پیش از قاعدگی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PCOS,Polycystic ovary syndrome,سندرم تخمدان پلی‌کیستیک,زنان و زایمان,به «سندرم تخمدان پلی‌کیستیک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Pap test,Papanicolaou test,آزمایش پاپ اسمیر,زنان و زایمان,به «آزمایش پاپ اسمیر» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HP,Hysterectomy procedure,عمل هیسترکتومی,زنان و زایمان,به «عمل هیسترکتومی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+C-section,Cesarean section,سزارین,زنان و زایمان,به «سزارین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+VBAC,Vaginal birth after cesarean,زایمان واژینال پس از سزارین,زنان و زایمان,به «زایمان واژینال پس از سزارین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PPH,Postpartum hemorrhage,خونریزی پس از زایمان,زنان و زایمان,به «خونریزی پس از زایمان» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+IUGR,Intrauterine growth restriction,محدودیت رشد داخل رحمی,زنان و زایمان,به «محدودیت رشد داخل رحمی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NICU,Neonatal intensive care unit,بخش مراقبت ویژه نوزادان,اطفال,به «بخش مراقبت ویژه نوزادان» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+APGAR,"Appearance, pulse, grimace, activity, respiration",امتیاز آپگار نوزاد,اطفال,به «امتیاز آپگار نوزاد» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+OCD,Obsessive-compulsive disorder,اختلال وسواس فکری عملی,روان‌پزشکی,به «اختلال وسواس فکری عملی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PTSD,Post-traumatic stress disorder,اختلال استرس پس از سانحه,روان‌پزشکی,به «اختلال استرس پس از سانحه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+GAD,Generalized anxiety disorder,اختلال اضطراب فراگیر,روان‌پزشکی,به «اختلال اضطراب فراگیر» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+MDD,Major depressive disorder,اختلال افسردگی اساسی,روان‌پزشکی,به «اختلال افسردگی اساسی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+BD,Bipolar disorder,اختلال دوقطبی,روان‌پزشکی,به «اختلال دوقطبی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PHQ-9,Patient Health Questionnaire-9,پرسش‌نامه سلامت بیمار ۹,روان‌پزشکی,به «پرسش‌نامه سلامت بیمار ۹» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+MRI brain,Magnetic resonance imaging of the brain,ام‌آر‌آی مغز,تصویربرداری,به «ام‌آر‌آی مغز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+MRA,Magnetic resonance angiography,آنژیوگرافی تشدید مغناطیسی,تصویربرداری,به «آنژیوگرافی تشدید مغناطیسی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+CTA,Computed tomography angiography,سی‌تی آنژیوگرافی,تصویربرداری,به «سی‌تی آنژیوگرافی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DEXA,Dual-energy X-ray absorptiometry,سنجش تراکم استخوان با اشعه ایکس دوگانه,تصویربرداری,به «سنجش تراکم استخوان با اشعه ایکس دوگانه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PFT,Pulmonary function test,آزمون عملکرد ریه,ریه,به «آزمون عملکرد ریه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+FEV1,Forced expiratory volume in one second,حجم بازدمی اجباری در یک ثانیه,ریه,به «حجم بازدمی اجباری در یک ثانیه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+FVC,Forced vital capacity,ظرفیت حیاتی اجباری,ریه,به «ظرفیت حیاتی اجباری» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PEF,Peak expiratory flow,جریان بازدمی اوج,ریه,به «جریان بازدمی اوج» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+OSA,Obstructive sleep apnea,آپنه انسدادی خواب,ریه,به «آپنه انسدادی خواب» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+BiPAP,Bilevel positive airway pressure,فشار مثبت دوسطحی راه هوایی,ریه,به «فشار مثبت دوسطحی راه هوایی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ETT,Endotracheal tube,لوله داخل نای,مراقبت ویژه,به «لوله داخل نای» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ETCO2,End-tidal carbon dioxide,دی‌اکسید کربن انتهای بازدم,مراقبت ویژه,به «دی‌اکسید کربن انتهای بازدم» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+FiO2,Fraction of inspired oxygen,کسر اکسیژن دمی,مراقبت ویژه,به «کسر اکسیژن دمی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+AED,Automated external defibrillator,دفیبریلاتور خارجی خودکار,اورژانس,به «دفیبریلاتور خارجی خودکار» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ROSC,Return of spontaneous circulation,بازگشت گردش خون خودبه‌خودی,اورژانس,به «بازگشت گردش خون خودبه‌خودی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+EMS,Emergency medical services,خدمات فوریت‌های پزشکی,اورژانس,به «خدمات فوریت‌های پزشکی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+POD,Postoperative day,روز پس از عمل,جراحی,به «روز پس از عمل» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+qAM,Every morning,هر صبح,داروها,به «هر صبح» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+AC,Before meals,پیش از غذا,داروها,به «پیش از غذا» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PC,After meals,پس از غذا,داروها,به «پس از غذا» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ADR,Adverse drug reaction,واکنش ناخواسته دارویی,داروها,به «واکنش ناخواسته دارویی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ADE,Adverse drug event,رویداد ناخواسته مرتبط با دارو,داروها,به «رویداد ناخواسته مرتبط با دارو» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NSAID,Nonsteroidal anti-inflammatory drug,داروی ضدالتهاب غیراستروئیدی,داروها,به «داروی ضدالتهاب غیراستروئیدی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ACEi,Angiotensin-converting enzyme inhibitor,مهارکننده آنزیم مبدل آنژیوتانسین,داروها,به «مهارکننده آنزیم مبدل آنژیوتانسین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ARB,Angiotensin receptor blocker,مسدودکننده گیرنده آنژیوتانسین,داروها,به «مسدودکننده گیرنده آنژیوتانسین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+CCB,Calcium channel blocker,مسدودکننده کانال کلسیم,داروها,به «مسدودکننده کانال کلسیم» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+BB,Beta blocker,بتابلوکر,داروها,به «بتابلوکر» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SSRI,Selective serotonin reuptake inhibitor,مهارکننده انتخابی بازجذب سروتونین,داروها,به «مهارکننده انتخابی بازجذب سروتونین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SNRI,Serotonin-norepinephrine reuptake inhibitor,مهارکننده بازجذب سروتونین و نوراپی‌نفرین,داروها,به «مهارکننده بازجذب سروتونین و نوراپی‌نفرین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PPI,Proton pump inhibitor,مهارکننده پمپ پروتون,داروها,به «مهارکننده پمپ پروتون» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+H2RA,Histamine-2 receptor antagonist,مهارکننده گیرنده هیستامین ۲,داروها,به «مهارکننده گیرنده هیستامین ۲» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DMARD,Disease-modifying antirheumatic drug,داروی تعدیل‌کننده بیماری روماتیسمی,داروها,به «داروی تعدیل‌کننده بیماری روماتیسمی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DOAC,Direct oral anticoagulant,ضدانعقاد خوراکی مستقیم,داروها,به «ضدانعقاد خوراکی مستقیم» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+LMWH,Low-molecular-weight heparin,هپارین با وزن مولکولی پایین,داروها,به «هپارین با وزن مولکولی پایین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+INH,Isoniazid,ایزونیازید,داروها,به «ایزونیازید» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+IVIG,Intravenous immunoglobulin,ایمونوگلوبولین وریدی,داروها,به «ایمونوگلوبولین وریدی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+TPA,Tissue plasminogen activator,فعال‌کننده پلاسمینوژن بافتی,داروها,به «فعال‌کننده پلاسمینوژن بافتی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+TTE,Transthoracic echocardiogram,اکوکاردیوگرافی از روی قفسه سینه,قلب و عروق,به «اکوکاردیوگرافی از روی قفسه سینه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+TEE,Transesophageal echocardiogram,اکوکاردیوگرافی از راه مری,قلب و عروق,به «اکوکاردیوگرافی از راه مری» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+EF,Ejection fraction,کسر جهشی,قلب و عروق,به «کسر جهشی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+LVEF,Left ventricular ejection fraction,کسر جهشی بطن چپ,قلب و عروق,به «کسر جهشی بطن چپ» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+RBBB,Right bundle branch block,بلوک شاخه راست,قلب و عروق,به «بلوک شاخه راست» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+LBBB,Left bundle branch block,بلوک شاخه چپ,قلب و عروق,به «بلوک شاخه چپ» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PVC,Premature ventricular contraction,انقباض زودرس بطنی,قلب و عروق,به «انقباض زودرس بطنی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PAC,Premature atrial contraction,انقباض زودرس دهلیزی,قلب و عروق,به «انقباض زودرس دهلیزی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SVT,Supraventricular tachycardia,تاکی‌کاردی فوق‌بطنی,قلب و عروق,به «تاکی‌کاردی فوق‌بطنی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+AVB,Atrioventricular block,بلوک دهلیزی بطنی,قلب و عروق,به «بلوک دهلیزی بطنی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PAD,Peripheral artery disease,بیماری شریان محیطی,قلب و عروق,به «بیماری شریان محیطی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PCI,Percutaneous coronary intervention,مداخله کرونری از راه پوست,قلب و عروق,به «مداخله کرونری از راه پوست» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+TAVR,Transcatheter aortic valve replacement,تعویض دریچه آئورت از راه کاتتر,قلب و عروق,به «تعویض دریچه آئورت از راه کاتتر» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+AAA,Abdominal aortic aneurysm,آنوریسم آئورت شکمی,قلب و عروق,به «آنوریسم آئورت شکمی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HLD,Hyperlipidemia,افزایش چربی خون,قلب و عروق,به «افزایش چربی خون» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NGT,Nasogastric tube,لوله بینی معده‌ای,گوارش,به «لوله بینی معده‌ای» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ERCP,Endoscopic retrograde cholangiopancreatography,کلانژیوپانکراتوگرافی رتروگراد آندوسکوپیک,گوارش,به «کلانژیوپانکراتوگرافی رتروگراد آندوسکوپیک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+EGD,Esophagogastroduodenoscopy,آندوسکوپی مری، معده و دوازدهه,گوارش,به «آندوسکوپی مری، معده و دوازدهه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HCC,Hepatocellular carcinoma,کارسینوم سلول‌های کبدی,گوارش,به «کارسینوم سلول‌های کبدی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NAFLD,Nonalcoholic fatty liver disease,بیماری کبد چرب غیرالکلی,گوارش,به «بیماری کبد چرب غیرالکلی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PBC,Primary biliary cholangitis,کلانژیت صفراوی اولیه,گوارش,به «کلانژیت صفراوی اولیه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+AP,Acute pancreatitis,پانکراتیت حاد,گوارش,به «پانکراتیت حاد» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SBO,Small bowel obstruction,انسداد روده باریک,گوارش,به «انسداد روده باریک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+LBO,Large bowel obstruction,انسداد روده بزرگ,گوارش,به «انسداد روده بزرگ» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+IBW,Ideal body weight,وزن ایده‌آل بدن,عمومی,به «وزن ایده‌آل بدن» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+TF,Tube feeding,تغذیه از راه لوله,تغذیه,به «تغذیه از راه لوله» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ONS,Oral nutritional supplement,مکمل تغذیه‌ای خوراکی,تغذیه,به «مکمل تغذیه‌ای خوراکی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ORIF,Open reduction and internal fixation,جااندازی باز و تثبیت داخلی,ارتوپدی,به «جااندازی باز و تثبیت داخلی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ROM,Range of motion,دامنه حرکتی,ارتوپدی,به «دامنه حرکتی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+WBAT,Weight bearing as tolerated,تحمل وزن بر اساس توان بیمار,ارتوپدی,به «تحمل وزن بر اساس توان بیمار» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ACL,Anterior cruciate ligament,رباط صلیبی قدامی,ارتوپدی,به «رباط صلیبی قدامی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PCL,Posterior cruciate ligament,رباط صلیبی خلفی,ارتوپدی,به «رباط صلیبی خلفی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DJD,Degenerative joint disease,بیماری تخریبی مفصل,ارتوپدی,به «بیماری تخریبی مفصل» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+OA,Osteoarthritis,استئوآرتریت,ارتوپدی,به «استئوآرتریت» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+RA,Rheumatoid arthritis,آرتریت روماتوئید,روماتولوژی,به «آرتریت روماتوئید» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SLE,Systemic lupus erythematosus,لوپوس اریتماتوز سیستمیک,روماتولوژی,به «لوپوس اریتماتوز سیستمیک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PMR,Polymyalgia rheumatica,پلی‌میالژی روماتیکا,روماتولوژی,به «پلی‌میالژی روماتیکا» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Gout,Gout,نقرس,روماتولوژی,به «نقرس» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DEXA scan,Dual-energy X-ray absorptiometry scan,اسکن سنجش تراکم استخوان,ارتوپدی,به «اسکن سنجش تراکم استخوان» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PNS,Peripheral nervous system,دستگاه عصبی محیطی,مغز و اعصاب,به «دستگاه عصبی محیطی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+GBS,Guillain-Barré syndrome,سندرم گیلن باره,مغز و اعصاب,به «سندرم گیلن باره» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ICH,Intracerebral hemorrhage,خونریزی داخل مغزی,مغز و اعصاب,به «خونریزی داخل مغزی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SAH,Subarachnoid hemorrhage,خونریزی زیرعنکبوتیه,مغز و اعصاب,به «خونریزی زیرعنکبوتیه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SDH,Subdural hematoma,هماتوم زیرسخت‌شامه‌ای,مغز و اعصاب,به «هماتوم زیرسخت‌شامه‌ای» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+EDH,Epidural hematoma,هماتوم اپیدورال,مغز و اعصاب,به «هماتوم اپیدورال» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NCS,Nerve conduction study,آزمون هدایت عصبی,مغز و اعصاب,به «آزمون هدایت عصبی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ICP monitor,Intracranial pressure monitor,پایش فشار داخل جمجمه,مغز و اعصاب,به «پایش فشار داخل جمجمه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+IOP,Intraocular pressure,فشار داخل چشم,چشم,به «فشار داخل چشم» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+IOL,Intraocular lens,عدسی داخل چشمی,چشم,به «عدسی داخل چشمی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+AMD,Age-related macular degeneration,دژنراسیون ماکولا وابسته به سن,چشم,به «دژنراسیون ماکولا وابسته به سن» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+OM,Otitis media,اوتیت میانی,گوش و حلق و بینی,به «اوتیت میانی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+AOM,Acute otitis media,اوتیت میانی حاد,گوش و حلق و بینی,به «اوتیت میانی حاد» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+OSAHS,Obstructive sleep apnea-hypopnea syndrome,سندرم آپنه هیپوپنه انسدادی خواب,ریه,به «سندرم آپنه هیپوپنه انسدادی خواب» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ABPA,Allergic bronchopulmonary aspergillosis,آسپرژیلوز آلرژیک برونکوپولمونری,ریه,به «آسپرژیلوز آلرژیک برونکوپولمونری» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ILD,Interstitial lung disease,بیماری بینابینی ریه,ریه,به «بیماری بینابینی ریه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+IPF,Idiopathic pulmonary fibrosis,فیبروز ریوی ایدیوپاتیک,ریه,به «فیبروز ریوی ایدیوپاتیک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+V/Q,Ventilation/perfusion,تهویه به پرفیوژن,ریه,به «تهویه به پرفیوژن» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+TBNA,Transbronchial needle aspiration,نمونه‌برداری سوزنی از راه برونش,ریه,به «نمونه‌برداری سوزنی از راه برونش» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+BAL,Bronchoalveolar lavage,لاواژ برونکوآلوئولار,ریه,به «لاواژ برونکوآلوئولار» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DIC,Disseminated intravascular coagulation,انعقاد منتشر داخل عروقی,خون‌شناسی,به «انعقاد منتشر داخل عروقی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+ITP,Immune thrombocytopenia,ترومبوسیتوپنی ایمنی,خون‌شناسی,به «ترومبوسیتوپنی ایمنی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+TTP,Thrombotic thrombocytopenic purpura,پورپورای ترومبوتیک ترومبوسیتوپنیک,خون‌شناسی,به «پورپورای ترومبوتیک ترومبوسیتوپنیک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+MM,Multiple myeloma,مولتیپل میلوما,خون‌شناسی,به «مولتیپل میلوما» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NHL,Non-Hodgkin lymphoma,لنفوم غیرهوچکین,خون‌شناسی,به «لنفوم غیرهوچکین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HL,Hodgkin lymphoma,لنفوم هوچکین,خون‌شناسی,به «لنفوم هوچکین» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+BMT,Bone marrow transplant,پیوند مغز استخوان,خون‌شناسی,به «پیوند مغز استخوان» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+HSCT,Hematopoietic stem cell transplantation,پیوند سلول‌های بنیادی خون‌ساز,خون‌شناسی,به «پیوند سلول‌های بنیادی خون‌ساز» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+MDS,Myelodysplastic syndrome,سندرم میلودیسپلاستیک,خون‌شناسی,به «سندرم میلودیسپلاستیک» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DVT prophylaxis,Deep vein thrombosis prophylaxis,پیشگیری از ترومبوز ورید عمقی,قلب و عروق,به «پیشگیری از ترومبوز ورید عمقی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+VTE,Venous thromboembolism,ترومبوآمبولی وریدی,قلب و عروق,به «ترومبوآمبولی وریدی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PICC,Peripherally inserted central catheter,کاتتر مرکزی واردشده از راه محیطی,پرستاری,به «کاتتر مرکزی واردشده از راه محیطی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+CVC,Central venous catheter,کاتتر ورید مرکزی,پرستاری,به «کاتتر ورید مرکزی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PIV,Peripheral intravenous catheter,کاتتر وریدی محیطی,پرستاری,به «کاتتر وریدی محیطی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Foley,Foley catheter,سوند فولی,پرستاری,به «سوند فولی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+IADL,Instrumental activities of daily living,فعالیت‌های ابزاری روزمره زندگی,توان‌بخشی,به «فعالیت‌های ابزاری روزمره زندگی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+OT,Occupational therapy,کاردرمانی,توان‌بخشی,به «کاردرمانی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SLP,Speech-language pathology,گفتاردرمانی,توان‌بخشی,به «گفتاردرمانی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DME,Durable medical equipment,تجهیزات پزشکی بادوام,توان‌بخشی,به «تجهیزات پزشکی بادوام» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+WB,Weight bearing,تحمل وزن,ارتوپدی,به «تحمل وزن» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+FU,Follow-up,پیگیری,عمومی,به «پیگیری» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+SHx,Social history,سابقه اجتماعی,عمومی,به «سابقه اجتماعی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+NKDA,No known drug allergies,حساسیت دارویی شناخته‌شده ندارد,عمومی,به «حساسیت دارویی شناخته‌شده ندارد» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+A&O,Alert and oriented,هوشیار و آگاه به زمان، مکان و شخص,عمومی,به «هوشیار و آگاه به زمان، مکان و شخص» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PERRLA,"Pupils equal, round, reactive to light and accommodation",مردمک‌ها برابر و واکنش‌پذیر به نور و تطابق,معاینه,به «مردمک‌ها برابر و واکنش‌پذیر به نور و تطابق» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+S/S,Signs and symptoms,علائم و نشانه‌ها,عمومی,به «علائم و نشانه‌ها» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+DDx,Differential diagnosis,تشخیص افتراقی,عمومی,به «تشخیص افتراقی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+C&S,Culture and sensitivity,کشت و حساسیت میکروبی,آزمایش,به «کشت و حساسیت میکروبی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+POD1,Postoperative day one,روز اول پس از عمل,جراحی,به «روز اول پس از عمل» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PWB,Partial weight bearing,تحمل وزن جزئی,ارتوپدی,به «تحمل وزن جزئی» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+PND,Paroxysmal nocturnal dyspnea,تنگی نفس حمله‌ای شبانه,قلب و عروق,به «تنگی نفس حمله‌ای شبانه» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+orthopnea,Orthopnea,تنگی نفس هنگام دراز کشیدن,قلب و عروق,به «تنگی نفس هنگام دراز کشیدن» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Syncope,Syncope,سنکوپ یا غش,عمومی,به «سنکوپ یا غش» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Presyncope,Presyncope,حالت نزدیک به غش,عمومی,به «حالت نزدیک به غش» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Cyanosis,Cyanosis,سیانوز یا کبودی پوست و مخاط,عمومی,به «سیانوز یا کبودی پوست و مخاط» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Erythema,Erythema,اریتم یا قرمزی پوست,پوست,به «اریتم یا قرمزی پوست» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+Pruritus,Pruritus,خارش,پوست,به «خارش» اشاره دارد؛ تفسیر دقیق این اصطلاح به زمینه بالینی وابسته است.,
+A1c,Hemoglobin A1c,هموگلوبین گلیکوزیله,غدد و متابولیسم,آزمایشی برای برآورد میانگین قند خون طی حدود دو تا سه ماه گذشته.,
+Dysplasia,Dysplasia,دیسپلازی یا رشد غیرطبیعی سلول‌ها,آسیب‌شناسی,تغییر غیرطبیعی در شکل، اندازه یا سازمان‌یافتگی سلول‌ها؛ تفسیر وابسته به بافت و زمینه است.,
+Anatomy,Anatomy,آناتومی,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cell,Cell,سلول,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tissue,Tissue,بافت,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Organ,Organ,اندام,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Artery,Artery,سرخرگ,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vein,Vein,سیاهرگ,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Capillary,Capillary,مویرگ,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Aorta,Aorta,آئورت,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vena cava,Vena cava,ورید اجوف,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Atrium,Atrium,دهلیز قلب,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ventricle,Ventricle,بطن قلب,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Myocardium,Myocardium,عضله قلب,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pericardium,Pericardium,پریکارد,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Endocardium,Endocardium,اندوکارد,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Valve,Valve,دریچه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Septum,Septum,تیغه جداکننده,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Coronary artery,Coronary artery,سرخرگ کرونر,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pulmonary artery,Pulmonary artery,سرخرگ ریوی,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pulmonary vein,Pulmonary vein,ورید ریوی,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Trachea,Trachea,نای,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bronchus,Bronchus,نایژه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bronchiole,Bronchiole,نایژک,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Alveolus,Alveolus,حبابچه ریوی,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pleura,Pleura,جنب,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Diaphragm,Diaphragm,دیافراگم,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Larynx,Larynx,حنجره,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pharynx,Pharynx,حلق,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Esophagus,Esophagus,مری,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Stomach,Stomach,معده,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Duodenum,Duodenum,دوازدهه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Jejunum,Jejunum,تهی‌روده,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ileum,Ileum,دراز‌روده,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cecum,Cecum,روده کور,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Colon,Colon,کولون,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Rectum,Rectum,راست‌روده,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Appendix,Appendix,آپاندیس,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Liver,Liver,کبد,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pancreas,Pancreas,لوزالمعده,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Spleen,Spleen,طحال,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Kidney,Kidney,کلیه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ureter,Ureter,حالب,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Urinary bladder,Urinary bladder,مثانه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Urethra,Urethra,میزراه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Uterus,Uterus,رحم,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ovary,Ovary,تخمدان,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fallopian tube,Fallopian tube,لوله فالوپ,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Prostate,Prostate,پروستات,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Testis,Testis,بیضه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cerebrum,Cerebrum,مخ,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cerebellum,Cerebellum,مخچه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Brainstem,Brainstem,ساقه مغز,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Spinal cord,Spinal cord,نخاع,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Meninges,Meninges,مننژها,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Neuron,Neuron,نورون,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Synapse,Synapse,سیناپس,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Retina,Retina,شبکیه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cornea,Cornea,قرنیه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Lens,Lens,عدسی چشم,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Iris,Iris,عنبیه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pupil,Pupil,مردمک,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cochlea,Cochlea,حلزون گوش,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tympanic membrane,Tympanic membrane,پرده صماخ,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Skin,Skin,پوست,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Epidermis,Epidermis,اپیدرم,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dermis,Dermis,درم,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Subcutaneous tissue,Subcutaneous tissue,بافت زیرجلدی,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bone,Bone,استخوان,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cartilage,Cartilage,غضروف,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tendon,Tendon,تاندون,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ligament,Ligament,رباط,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Skeletal muscle,Skeletal muscle,عضله اسکلتی,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Smooth muscle,Smooth muscle,عضله صاف,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Synovium,Synovium,غشای سینوویال,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Femur,Femur,استخوان ران,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tibia,Tibia,درشت‌نی,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fibula,Fibula,نازک‌نی,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Humerus,Humerus,استخوان بازو,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Radius,Radius,زند زبرین,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ulna,Ulna,زند زیرین,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Clavicle,Clavicle,ترقوه,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Scapula,Scapula,کتف,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Sternum,Sternum,جناغ,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vertebra,Vertebra,مهره,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pelvis,Pelvis,لگن,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Patella,Patella,کشکک,آناتومی,اصطلاح پزشکی مربوط به حوزه «آناتومی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Migraine,Migraine,میگرن,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dizziness,Dizziness,سرگیجه,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vertigo,Vertigo,احساس چرخش محیط,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fatigue,Fatigue,خستگی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Weakness,Weakness,ضعف,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Malaise,Malaise,بی‌حالی عمومی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Chills,Chills,لرز,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Sweating,Sweating,تعریق,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Night sweats,Night sweats,تعریق شبانه,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Weight loss,Weight loss,کاهش وزن,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Weight gain,Weight gain,افزایش وزن,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Anorexia,Anorexia,بی‌اشتهایی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Nausea,Nausea,تهوع,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vomiting,Vomiting,استفراغ,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Diarrhea,Diarrhea,اسهال,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Constipation,Constipation,یبوست,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Abdominal pain,Abdominal pain,درد شکم,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Chest pain,Chest pain,درد قفسه سینه,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Back pain,Back pain,کمردرد,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Neck pain,Neck pain,گردن‌درد,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Joint pain,Joint pain,درد مفصل,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Muscle pain,Muscle pain,درد عضله,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cough,Cough,سرفه,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Sputum,Sputum,خلط,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hemoptysis,Hemoptysis,خلط خونی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Wheezing,Wheezing,خس‌خس سینه,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Stridor,Stridor,صدای زیر تنفسی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Palpitation,Palpitation,تپش قلب,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pallor,Pallor,رنگ‌پریدگی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Jaundice,Jaundice,زردی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Rash,Rash,بثورات پوستی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Urticaria,Urticaria,کهیر,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Paresthesia,Paresthesia,گزگز یا مورمور,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Numbness,Numbness,بی‌حسی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tremor,Tremor,لرزش,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Confusion,Confusion,گیجی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Delirium,Delirium,هذیان حاد,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Insomnia,Insomnia,بی‌خوابی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Somnolence,Somnolence,خواب‌آلودگی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Polyuria,Polyuria,پرادراری,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Oliguria,Oliguria,کم‌ادراری,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Anuria,Anuria,قطع ادرار,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dysuria,Dysuria,درد یا سوزش ادرار,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hematuria,Hematuria,خون در ادرار,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Nocturia,Nocturia,ادرار شبانه,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Incontinence,Incontinence,بی‌اختیاری,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Urinary urgency,Urinary urgency,احساس فوریت ادرار,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Urinary frequency,Urinary frequency,تکرر ادرار,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Menorrhagia,Menorrhagia,خون‌ریزی شدید قاعدگی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Amenorrhea,Amenorrhea,قطع قاعدگی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dysmenorrhea,Dysmenorrhea,قاعدگی دردناک,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vaginal discharge,Vaginal discharge,ترشح واژینال,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Erectile dysfunction,Erectile dysfunction,اختلال نعوظ,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dysphagia,Dysphagia,اختلال بلع,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Odynophagia,Odynophagia,درد هنگام بلع,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Heartburn,Heartburn,سوزش سردل,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Reflux,Reflux,بازگشت محتویات معده,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bloating,Bloating,نفخ,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Flatulence,Flatulence,دفع گاز روده,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tenesmus,Tenesmus,احساس دفع ناکامل,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Melena,Melena,مدفوع سیاه قیری,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hematochezia,Hematochezia,خون روشن در مدفوع,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Diplopia,Diplopia,دوبینی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Blurred vision,Blurred vision,تاری دید,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Photophobia,Photophobia,ترس از نور,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tinnitus,Tinnitus,وزوز گوش,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hearing loss,Hearing loss,کاهش شنوایی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Anosmia,Anosmia,از دست رفتن بویایی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ageusia,Ageusia,از دست رفتن چشایی,علائم و نشانه‌ها,اصطلاح پزشکی مربوط به حوزه «علائم و نشانه‌ها»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hypotension,Hypotension,افت فشار خون,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Atherosclerosis,Atherosclerosis,تصلب شرایین,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Angina pectoris,Angina pectoris,آنژین صدری,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Arrhythmia,Arrhythmia,آریتمی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Heart failure,Heart failure,نارسایی قلبی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cardiomyopathy,Cardiomyopathy,کاردیومیوپاتی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Endocarditis,Endocarditis,اندوکاردیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Myocarditis,Myocarditis,میوکاردیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pericarditis,Pericarditis,پریکاردیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Aortic stenosis,Aortic stenosis,تنگی دریچه آئورت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Mitral regurgitation,Mitral regurgitation,نارسایی دریچه میترال,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Varicose veins,Varicose veins,واریس,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bronchitis,Bronchitis,برونشیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bronchiolitis,Bronchiolitis,برونشیولیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Emphysema,Emphysema,آمفیزم,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pulmonary fibrosis,Pulmonary fibrosis,فیبروز ریوی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pleurisy,Pleurisy,پلورزی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pulmonary edema,Pulmonary edema,ادم ریه,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Sleep apnea,Sleep apnea,آپنه خواب,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Lung cancer,Lung cancer,سرطان ریه,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Sinusitis,Sinusitis,سینوزیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Rhinitis,Rhinitis,رینیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tonsillitis,Tonsillitis,التهاب لوزه,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pharyngitis,Pharyngitis,التهاب حلق,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Laryngitis,Laryngitis,التهاب حنجره,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Peptic ulcer,Peptic ulcer,زخم پپتیک,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Gastritis,Gastritis,التهاب معده,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Diverticulitis,Diverticulitis,دیورتیکولیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cholecystitis,Cholecystitis,التهاب کیسه صفرا,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cholelithiasis,Cholelithiasis,سنگ کیسه صفرا,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fatty liver disease,Fatty liver disease,بیماری کبد چرب,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Glomerulonephritis,Glomerulonephritis,گلومرولونفریت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pyelonephritis,Pyelonephritis,پیلونفریت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Nephrolithiasis,Nephrolithiasis,سنگ کلیه,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cystitis,Cystitis,التهاب مثانه,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Urethritis,Urethritis,التهاب میزراه,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Prostatitis,Prostatitis,التهاب پروستات,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Endometriosis,Endometriosis,اندومتریوز,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Uterine fibroid,Uterine fibroid,فیبروم رحم,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ovarian cyst,Ovarian cyst,کیست تخمدان,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Ectopic pregnancy,Ectopic pregnancy,بارداری خارج‌رحمی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Preeclampsia,Preeclampsia,پره‌اکلامپسی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Osteoporosis,Osteoporosis,پوکی استخوان,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Psoriasis,Psoriasis,پسوریازیس,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Eczema,Eczema,اگزما,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cellulitis,Cellulitis,سلولیت عفونی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Atopic dermatitis,Atopic dermatitis,درماتیت آتوپیک,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Acne vulgaris,Acne vulgaris,آکنه معمولی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Melanoma,Melanoma,ملانوما,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Basal cell carcinoma,Basal cell carcinoma,کارسینوم سلول بازال,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Thalassemia,Thalassemia,تالاسمی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hemophilia,Hemophilia,هموفیلی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Thrombocytopenia,Thrombocytopenia,کاهش پلاکت خون,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Leukopenia,Leukopenia,کاهش گلبول سفید,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Neutropenia,Neutropenia,کاهش نوتروفیل,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Meningitis,Meningitis,مننژیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Encephalitis,Encephalitis,آنسفالیت,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Epilepsy,Epilepsy,صرع,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Peripheral neuropathy,Peripheral neuropathy,نوروپاتی محیطی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bell palsy,Bell palsy,فلج بل,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Myasthenia gravis,Myasthenia gravis,میاستنی گراویس,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Goiter,Goiter,گواتر,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hypoglycemia,Hypoglycemia,افت قند خون,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hyperglycemia,Hyperglycemia,افزایش قند خون,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cushing syndrome,Cushing syndrome,سندرم کوشینگ,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Addison disease,Addison disease,بیماری آدیسون,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Obesity,Obesity,چاقی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Metabolic syndrome,Metabolic syndrome,سندرم متابولیک,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Depression,Depression,افسردگی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Schizophrenia,Schizophrenia,اسکیزوفرنی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Panic disorder,Panic disorder,اختلال پانیک,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Attention deficit hyperactivity disorder,Attention deficit hyperactivity disorder,اختلال کم‌توجهی و بیش‌فعالی,بیماری‌ها و اختلالات,اصطلاح پزشکی مربوط به حوزه «بیماری‌ها و اختلالات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+White blood cell count,White blood cell count,شمارش گلبول سفید,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Red blood cell count,Red blood cell count,شمارش گلبول قرمز,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Platelet count,Platelet count,شمارش پلاکت,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Reticulocyte count,Reticulocyte count,شمارش رتیکولوسیت,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Blood culture,Blood culture,کشت خون,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Urine culture,Urine culture,کشت ادرار,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Stool culture,Stool culture,کشت مدفوع,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fecal occult blood test,Fecal occult blood test,آزمایش خون مخفی در مدفوع,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Lipid profile,Lipid profile,آزمایش چربی خون,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Serum creatinine,Serum creatinine,کراتینین سرم,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Serum sodium,Serum sodium,سدیم سرم,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Serum potassium,Serum potassium,پتاسیم سرم,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Serum calcium,Serum calcium,کلسیم سرم,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Serum magnesium,Serum magnesium,منیزیم سرم,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Serum phosphate,Serum phosphate,فسفات سرم,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bilirubin,Bilirubin,بیلی‌روبین,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Albumin,Albumin,آلبومین,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Free triiodothyronine,Free triiodothyronine,تری‌یودوتیرونین آزاد,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Serum ferritin,Serum ferritin,فریتین سرم,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Serum iron,Serum iron,آهن سرم,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vitamin D,Vitamin D,ویتامین د,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Electrolyte panel,Electrolyte panel,پنل الکترولیت,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pregnancy test,Pregnancy test,آزمایش بارداری,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Human papillomavirus test,Human papillomavirus test,آزمایش ویروس پاپیلومای انسانی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Mammography,Mammography,ماموگرافی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Doppler ultrasound,Doppler ultrasound,سونوگرافی داپلر,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Echocardiography,Echocardiography,اکوکاردیوگرافی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Electrocardiography,Electrocardiography,الکتروکاردیوگرافی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Holter monitoring,Holter monitoring,پایش هولتر,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Exercise stress test,Exercise stress test,تست ورزش قلب,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Chest radiography,Chest radiography,رادیوگرافی قفسه سینه,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Magnetic resonance cholangiopancreatography,Magnetic resonance cholangiopancreatography,ام‌آر کلانژیوپانکراتوگرافی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bone densitometry,Bone densitometry,سنجش تراکم استخوان,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Endoscopy,Endoscopy,آندوسکوپی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Colonoscopy,Colonoscopy,کولونوسکوپی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bronchoscopy,Bronchoscopy,برونکوسکوپی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cystoscopy,Cystoscopy,سیستوسکوپی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Arthroscopy,Arthroscopy,آرتروسکوپی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Electroencephalography,Electroencephalography,الکتروانسفالوگرافی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Electromyography,Electromyography,الکترومیوگرافی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Spirometry,Spirometry,اسپیرومتری,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Sleep study,Sleep study,مطالعه خواب,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bone marrow biopsy,Bone marrow biopsy,نمونه‌برداری مغز استخوان,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fine needle aspiration,Fine needle aspiration,نمونه‌برداری با سوزن ظریف,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Histopathology,Histopathology,آسیب‌شناسی بافتی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Immunohistochemistry,Immunohistochemistry,ایمنی‌بافت‌شیمی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Molecular testing,Molecular testing,آزمایش مولکولی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Genetic testing,Genetic testing,آزمایش ژنتیک,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Karyotype,Karyotype,کاریوتایپ یا کاریوتیپ کروموزومی,آزمایش‌ها و تصویربرداری,اصطلاح پزشکی مربوط به حوزه «آزمایش‌ها و تصویربرداری»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Surgery,Surgery,جراحی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Laparoscopy,Laparoscopy,لاپاراسکوپی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Laparotomy,Laparotomy,لاپاراتومی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Appendectomy,Appendectomy,برداشتن آپاندیس,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cholecystectomy,Cholecystectomy,برداشتن کیسه صفرا,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Colectomy,Colectomy,برداشتن بخشی یا تمام کولون,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Gastrectomy,Gastrectomy,برداشتن بخشی یا تمام معده,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Mastectomy,Mastectomy,برداشتن پستان,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hysterectomy,Hysterectomy,برداشتن رحم,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Oophorectomy,Oophorectomy,برداشتن تخمدان,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Nephrectomy,Nephrectomy,برداشتن کلیه,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Prostatectomy,Prostatectomy,برداشتن پروستات,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Thyroidectomy,Thyroidectomy,برداشتن تیروئید,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tonsillectomy,Tonsillectomy,برداشتن لوزه,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Adenoidectomy,Adenoidectomy,برداشتن آدنوئید,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cataract surgery,Cataract surgery,جراحی آب مروارید,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Angioplasty,Angioplasty,آنژیوپلاستی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Stent placement,Stent placement,گذاشتن استنت,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pacemaker implantation,Pacemaker implantation,کاشت ضربان‌ساز,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Defibrillation,Defibrillation,دفیبریلاسیون,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cardioversion,Cardioversion,کاردیوورژن,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Thrombolysis,Thrombolysis,حل کردن لخته,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Thrombectomy,Thrombectomy,برداشت لخته,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dialysis,Dialysis,دیالیز,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Intubation,Intubation,لوله‌گذاری داخل نای,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tracheostomy,Tracheostomy,تراکئوستومی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Mechanical ventilation,Mechanical ventilation,تهویه مکانیکی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Oxygen therapy,Oxygen therapy,اکسیژن‌درمانی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Nebulization,Nebulization,نبولایزر درمانی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Chest physiotherapy,Chest physiotherapy,فیزیوتراپی قفسه سینه,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Wound dressing,Wound dressing,پانسمان زخم,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Suturing,Suturing,بخیه‌زدن,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Debridement,Debridement,برداشت بافت مرده زخم,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Drainage,Drainage,تخلیه,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Incision and drainage,Incision and drainage,برش و تخلیه,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Blood transfusion,Blood transfusion,انتقال خون,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Platelet transfusion,Platelet transfusion,انتقال پلاکت,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Intravenous infusion,Intravenous infusion,انفوزیون وریدی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fluid resuscitation,Fluid resuscitation,احیای مایعات,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vaccination,Vaccination,واکسیناسیون,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Immunization,Immunization,ایمن‌سازی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Radiotherapy,Radiotherapy,پرتودرمانی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Chemotherapy,Chemotherapy,شیمی‌درمانی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Immunotherapy,Immunotherapy,ایمنی‌درمانی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Targeted therapy,Targeted therapy,درمان هدفمند,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hormone therapy,Hormone therapy,هورمون‌درمانی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Physical therapy,Physical therapy,فیزیوتراپی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cognitive behavioral therapy,Cognitive behavioral therapy,درمان شناختی رفتاری,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Psychotherapy,Psychotherapy,روان‌درمانی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Electroconvulsive therapy,Electroconvulsive therapy,درمان با تشنج الکتریکی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Acupuncture,Acupuncture,طب سوزنی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Rehabilitation,Rehabilitation,توان‌بخشی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Palliative care,Palliative care,مراقبت تسکینی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hospice care,Hospice care,مراقبت پایان عمر,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Local anesthesia,Local anesthesia,بی‌حسی موضعی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+General anesthesia,General anesthesia,بیهوشی عمومی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Regional anesthesia,Regional anesthesia,بی‌حسی ناحیه‌ای,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Epidural anesthesia,Epidural anesthesia,بی‌حسی اپیدورال,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Spinal anesthesia,Spinal anesthesia,بی‌حسی نخاعی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Nerve block,Nerve block,بلوک عصبی,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Epidural injection,Epidural injection,تزریق اپیدورال,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Joint injection,Joint injection,تزریق داخل مفصل,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vaccination booster,Vaccination booster,دوز یادآور واکسن,درمان و اقدامات,اصطلاح پزشکی مربوط به حوزه «درمان و اقدامات»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Analgesic,Analgesic,داروی ضد درد,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antipyretic,Antipyretic,داروی تب‌بر,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antifungal,Antifungal,داروی ضدقارچ,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antiparasitic,Antiparasitic,داروی ضدانگل,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antihypertensive,Antihypertensive,داروی کاهنده فشار خون,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Diuretic,Diuretic,داروی مدر,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Anticoagulant,Anticoagulant,داروی ضدانعقاد,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antiplatelet,Antiplatelet,داروی ضدپلاکت,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Thrombolytic,Thrombolytic,داروی حل‌کننده لخته,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Statin,Statin,داروی استاتین,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fibrate,Fibrate,داروی فیبرات,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Insulin,Insulin,انسولین,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Metformin,Metformin,متفورمین,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Sulfonylurea,Sulfonylurea,سولفونیل‌اوره,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+GLP-1 receptor agonist,GLP-1 receptor agonist,آگونیست گیرنده جی‌ال‌پی یک,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+SGLT2 inhibitor,SGLT2 inhibitor,مهارکننده اس‌جی‌ال‌تی دو,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Corticosteroid,Corticosteroid,کورتیکواستروئید,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Glucocorticoid,Glucocorticoid,گلوکوکورتیکوئید,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bronchodilator,Bronchodilator,گشادکننده برونش,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Beta-2 agonist,Beta-2 agonist,آگونیست بتا دو,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Anticholinergic,Anticholinergic,داروی آنتی‌کولینرژیک,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Inhaled corticosteroid,Inhaled corticosteroid,کورتیکواستروئید استنشاقی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antihistamine,Antihistamine,آنتی‌هیستامین,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Decongestant,Decongestant,ضداحتقان,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+H2 receptor antagonist,H2 receptor antagonist,مهارکننده گیرنده اچ دو,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antacid,Antacid,آنتی‌اسید,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antiemetic,Antiemetic,ضدتهوع,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Laxative,Laxative,ملین,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antidiarrheal,Antidiarrheal,ضداسهال,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antispasmodic,Antispasmodic,ضداسپاسم,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antidepressant,Antidepressant,ضدافسردگی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Benzodiazepine,Benzodiazepine,بنزودیازپین,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antipsychotic,Antipsychotic,داروی ضدروان‌پریشی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Mood stabilizer,Mood stabilizer,تثبیت‌کننده خلق,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Anticonvulsant,Anticonvulsant,داروی ضدتشنج,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antiepileptic,Antiepileptic,داروی ضدصرع,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Opioid,Opioid,داروی اوپیوئیدی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Muscle relaxant,Muscle relaxant,شل‌کننده عضلانی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Local anesthetic,Local anesthetic,بی‌حس‌کننده موضعی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+General anesthetic,General anesthetic,داروی بیهوشی عمومی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antineoplastic,Antineoplastic,داروی ضدسرطان,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Immunosuppressant,Immunosuppressant,داروی سرکوب‌کننده ایمنی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Immunomodulator,Immunomodulator,تعدیل‌کننده سیستم ایمنی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Thyroid hormone,Thyroid hormone,هورمون تیروئید,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antithyroid drug,Antithyroid drug,داروی ضدتیروئید,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Estrogen,Estrogen,استروژن,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Progesterone,Progesterone,پروژسترون,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Oral contraceptive,Oral contraceptive,قرص ضدبارداری خوراکی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Iron supplement,Iron supplement,مکمل آهن,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Folic acid,Folic acid,اسید فولیک,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vitamin supplement,Vitamin supplement,مکمل ویتامین,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Electrolyte replacement,Electrolyte replacement,جایگزینی الکترولیت,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antiseptic,Antiseptic,ضدعفونی‌کننده,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Disinfectant,Disinfectant,گندزدا,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Adjuvant,Adjuvant,ادجوانت یا ماده کمکی واکسن,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antidote,Antidote,پادزهر,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Activated charcoal,Activated charcoal,زغال فعال,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Osmotic diuretic,Osmotic diuretic,مدر اسموتیک,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Loop diuretic,Loop diuretic,مدر لوپ,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Thiazide diuretic,Thiazide diuretic,مدر تیازیدی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Potassium-sparing diuretic,Potassium-sparing diuretic,مدر نگه‌دارنده پتاسیم,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Nitrate,Nitrate,داروی نیتراتی,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vasodilator,Vasodilator,گشادکننده عروق,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vasopressor,Vasopressor,داروی افزایش‌دهنده فشار عروق,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Inotrope,Inotrope,داروی تقویت‌کننده انقباض قلب,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Sedative,Sedative,داروی آرام‌بخش,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hypnotic,Hypnotic,داروی خواب‌آور,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Anticoagulation reversal agent,Anticoagulation reversal agent,عامل خنثی‌کننده ضدانعقاد,داروشناسی,اصطلاح پزشکی مربوط به حوزه «داروشناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Parasite,Parasite,انگل,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Protozoan,Protozoan,تک‌یاخته,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Helminth,Helminth,کرم انگلی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pathogen,Pathogen,عامل بیماری‌زا,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Microbiome,Microbiome,میکروبیوم,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Normal flora,Normal flora,فلور طبیعی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Colonization,Colonization,کلونیزاسیون,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Contamination,Contamination,آلودگی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Immunoglobulin,Immunoglobulin,ایمونوگلوبولین,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Innate immunity,Innate immunity,ایمنی ذاتی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Adaptive immunity,Adaptive immunity,ایمنی اکتسابی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Vaccine efficacy,Vaccine efficacy,اثربخشی واکسن,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Incubation period,Incubation period,دوره نهفتگی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Transmission,Transmission,انتقال بیماری,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Airborne transmission,Airborne transmission,انتقال از راه هوا,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Droplet transmission,Droplet transmission,انتقال از طریق قطرات تنفسی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Contact transmission,Contact transmission,انتقال تماسی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Nosocomial infection,Nosocomial infection,عفونت بیمارستانی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Healthcare-associated infection,Healthcare-associated infection,عفونت مرتبط با مراقبت سلامت,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antimicrobial resistance,Antimicrobial resistance,مقاومت ضدمیکروبی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Antibiotic resistance,Antibiotic resistance,مقاومت آنتی‌بیوتیکی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Septic shock,Septic shock,شوک سپتیک,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bacteremia,Bacteremia,باکتریمی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Viremia,Viremia,ویروسمی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fungemia,Fungemia,قارچ‌خونی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Abscess,Abscess,آبسه,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Boil,Boil,دمل,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Furuncle,Furuncle,فورونکل,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Carbuncle,Carbuncle,کاربونکل,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Impetigo,Impetigo,زردزخم,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Erysipelas,Erysipelas,اریزیپلاس,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Herpes simplex,Herpes simplex,هرپس سیمپلکس,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Herpes zoster,Herpes zoster,زونا,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Varicella,Varicella,آبله‌مرغان,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Measles,Measles,سرخک,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Mumps,Mumps,اوریون,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Rubella,Rubella,سرخجه,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Influenza,Influenza,آنفلوانزا,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+COVID-19,COVID-19,کووید نوزده,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Respiratory syncytial virus infection,Respiratory syncytial virus infection,عفونت ویروس سن‌سیشیال تنفسی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dengue fever,Dengue fever,تب دنگی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Malaria,Malaria,مالاریا,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Typhoid fever,Typhoid fever,تب تیفوئید,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cholera,Cholera,وبا,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Brucellosis,Brucellosis,بروسلوز,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Lyme disease,Lyme disease,بیماری لایم,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Tetanus,Tetanus,کزاز,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Diphtheria,Diphtheria,دیفتری,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pertussis,Pertussis,سیاه‌سرفه,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Rabies,Rabies,هاری,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Toxoplasmosis,Toxoplasmosis,توکسوپلاسموز,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Candidiasis,Candidiasis,کاندیدیازیس,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Aspergillosis,Aspergillosis,آسپرژیلوز,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cryptococcosis,Cryptococcosis,کریپتوکوکوز,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Giardiasis,Giardiasis,ژیاردیازیس,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Amoebiasis,Amoebiasis,آمیبیاز,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pinworm infection,Pinworm infection,عفونت کرمک,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Scabies,Scabies,گال,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pediculosis,Pediculosis,شپش‌زدگی,عفونت و میکروب‌شناسی,اصطلاح پزشکی مربوط به حوزه «عفونت و میکروب‌شناسی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Triage,Triage,تریاژ یا اولویت‌بندی بیماران,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Body temperature,Body temperature,دمای بدن,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pulse rate,Pulse rate,تعداد نبض,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Oxygen saturation,Oxygen saturation,اشباع اکسیژن,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Blood pressure measurement,Blood pressure measurement,اندازه‌گیری فشار خون,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pain scale,Pain scale,مقیاس سنجش درد,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Consciousness,Consciousness,سطح هوشیاری,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Orientation,Orientation,آگاهی از زمان و مکان و شخص,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dehydration,Dehydration,کم‌آبی بدن,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Fluid overload,Fluid overload,اضافه‌بار مایعات,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Electrolyte imbalance,Electrolyte imbalance,اختلال تعادل الکترولیت,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Acid-base disorder,Acid-base disorder,اختلال اسید و باز,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Metabolic acidosis,Metabolic acidosis,اسیدوز متابولیک,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Metabolic alkalosis,Metabolic alkalosis,آلکالوز متابولیک,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Respiratory acidosis,Respiratory acidosis,اسیدوز تنفسی,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Respiratory alkalosis,Respiratory alkalosis,آلکالوز تنفسی,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hypoxia,Hypoxia,کمبود اکسیژن بافتی,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hypoxemia,Hypoxemia,کاهش اکسیژن خون,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hypercapnia,Hypercapnia,افزایش دی‌اکسید کربن خون,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Hypovolemic shock,Hypovolemic shock,شوک ناشی از کاهش حجم خون,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Cardiogenic shock,Cardiogenic shock,شوک قلبی,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Adverse effect,Adverse effect,اثر ناخواسته,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Side effect,Side effect,عارضه جانبی,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Drug interaction,Drug interaction,تداخل دارویی,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Contraindication,Contraindication,موارد منع مصرف,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Indication,Indication,اندیکاسیون یا مورد مصرف,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dosage,Dosage,مقدار مصرف دارو,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Dose,Dose,دوز یا مقدار دارو,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Route of administration,Route of administration,راه تجویز دارو,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Half-life,Half-life,نیمه‌عمر,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Bioavailability,Bioavailability,فراهمی زیستی,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pharmacokinetics,Pharmacokinetics,فارماکوکینتیک,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Pharmacodynamics,Pharmacodynamics,فارماکودینامیک,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Therapeutic range,Therapeutic range,محدوده درمانی,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
+Toxicity,Toxicity,سمیت,مراقبت و مفاهیم بالینی,اصطلاح پزشکی مربوط به حوزه «مراقبت و مفاهیم بالینی»؛ معنی فارسی آن در ستون مربوط درج شده است. تفسیر دقیق به متن و زمینه بالینی وابسته است.,افزوده‌شده برای تکمیل بانک واژگان؛ نیازمند بازبینی تخصصی
